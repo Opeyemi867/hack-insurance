@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Claim Assessment | ClaimWise</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <h1 class="logo">ClaimWise</h1>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Motor Insurance Claim Assessment</h2>
+    <p>Please answer the questions below to assess your claim eligibility.</p>
+
+    <form id="claimForm">
+
+      <!-- STEP 1: Policy Info -->
+      <section class="form-step">
+        <h3>1. Policy Information</h3>
+        <label>
+          Policy Status
+          <select id="policyStatus" required>
+            <option value="">Select</option>
+            <option value="active">Active</option>
+            <option value="expired">Expired</option>
+          </select>
+        </label>
+
+        <label>
+          Insurance Provider
+          <input type="text" id="provider" placeholder="e.g. Heirs Insurance" required />
+        </label>
+      </section>
+
+      <!-- STEP 2: Incident Details -->
+      <section class="form-step">
+        <h3>2. Incident Details</h3>
+        <label>
+          Incident Type
+          <select id="incidentType" required>
+            <option value="">Select</option>
+            <option value="accident">Accident</option>
+            <option value="theft">Theft</option>
+            <option value="fire">Fire</option>
+          </select>
+        </label>
+
+        <label>
+          Date of Incident
+          <input type="date" id="incidentDate" required />
+        </label>
+
+        <label>
+          Location
+          <input type="text" id="location" placeholder="City / State" required />
+        </label>
+      </section>
+
+      <!-- STEP 3: Document Uploads -->
+      <section class="form-step">
+        <h3>3. Upload Required Documents</h3>
+
+        <label>
+          Photo
+          <input type="file" id="damagePhoto" accept="image/*" required>
+        </label>
+
+        <!-- <label>
+          Vehicle License
+          <input type="file" id="vehicleLicenseFile" accept=".pdf,.jpg,.png" />
+        </label>
+
+        <label>
+          Driver’s License
+          <input type="file" id="driversLicenseFile" accept=".pdf,.jpg,.png" />
+        </label>
+
+        <label>
+          Photos of Damage
+          <input type="file" id="photosFile" accept=".jpg,.png" multiple />
+        </label>
+      </section> -->
+
+      <button type="submit" class="btn-primary">Assess Claim</button>
+
+    </form>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
